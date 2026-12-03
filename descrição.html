@@ -1,33 +1,34 @@
 
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js"></script>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
-    <title>Descrição dos Livros - Storebooks</title>
+    <title>Storebooks - Descrição</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
 
-    <nav class="navbar navbar-expand-lg bg-body-tertiary">
-        <div class="container-fluid">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
             <a class="navbar-brand" href="index.html">Storebooks</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
-                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                aria-expanded="false" aria-label="Toggle navigation">
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
                 <span class="navbar-toggler-icon"></span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
                     <li class="nav-item">
                         <a class="nav-link" href="index.html">Início</a>
                     </li>
+
                     <li class="nav-item">
-                        <a class="nav-link active" href="descrição.html">Descrição</a>
+                        <a class="nav-link" href="descrição.html">Descrição</a>
                     </li>
+
                     <li class="nav-item">
                         <a class="nav-link" href="compra.html">Compra</a>
                     </li>
@@ -36,127 +37,92 @@
         </div>
     </nav>
 
-    
-    <div class="container mt-4 text-center">
 
-        <h1>Conheça nossos livros</h1>
-        <p>
-            Explore algumas das histórias mais famosas da literatura,
-            conhecendo um pouco sobre cada livro.
-        </p>
-    </div>
-
-  
     <div class="container mt-4">
-        <div class="row">
+        <h1 class="text-center">Nossos Livros</h1>
+        <p class="text-center">Conheça um pouco sobre cada livro disponível em nossa loja.</p>
+
+
+        <div class="row mt-4">
+
             <div class="col-md-4 mb-4">
                 <div class="card h-100">
                     <img src="img/mobydick.jpg" class="card-img-top" alt="Moby Dick">
                     <div class="card-body">
                         <h5 class="card-title">Moby Dick</h5>
-                        <p class="card-text">
-                            A história acompanha o capitão Ahab e sua obsessiva
-                            busca por uma enorme baleia branca chamada Moby Dick.
-                            A obra apresenta uma aventura pelo mar e aborda
-                            temas como vingança e obsessão.
-                        </p>
-                        <a href="compra.html" class="btn btn-primary">Comprar</a>
+                        <p class="card-text">A história de um capitão que busca encontrar uma enorme baleia branca.</p>
+                        <p>R$ 39,90 <a href="compra.html" class="btn btn-primary">Comprar</a></p>
                     </div>
                 </div>
             </div>
 
-            
             <div class="col-md-4 mb-4">
                 <div class="card h-100">
                     <img src="img/domquixotelivro.jpg" class="card-img-top" alt="Dom Quixote">
                     <div class="card-body">
                         <h5 class="card-title">Dom Quixote</h5>
-                        <p class="card-text">
-                            Um homem apaixonado por histórias de cavalaria
-                            decide se tornar um cavaleiro e viver suas próprias
-                            aventuras. Durante sua jornada, começa a confundir
-                            a fantasia com a realidade.
-                        </p>
-                        <a href="compra.html" class="btn btn-primary">Comprar</a>
+                        <p class="card-text">A aventura de um homem que decide se tornar um cavaleiro.</p>
+                        <p>R$ 49,90 <a href="compra.html" class="btn btn-primary">Comprar</a></p>
                     </div>
                 </div>
             </div>
 
-            
             <div class="col-md-4 mb-4">
                 <div class="card h-100">
                     <img src="img/pequenoprincipe.jpg" class="card-img-top" alt="O Pequeno Príncipe">
                     <div class="card-body">
                         <h5 class="card-title">O Pequeno Príncipe</h5>
-                        <p class="card-text">
-                            Um pequeno príncipe viaja por diferentes planetas
-                            e conhece personagens que ensinam importantes
-                            lições sobre amizade, amor e a vida.
-                        </p>
-                        <a href="compra.html" class="btn btn-primary">Comprar</a>
+                        <p class="card-text">Uma história sobre amizade, carinho e a importância das coisas simples.</p>
+                        <p>R$ 29,90 <a href="compra.html" class="btn btn-primary">Comprar</a></p>
                     </div>
                 </div>
             </div>
 
-          
             <div class="col-md-4 mb-4">
                 <div class="card h-100">
-                    <img src="img/harrypotterpedra.jpg" class="card-img-top" alt="Harry Potter">
+                    <img src="img/harrypotterpedra.jpg" class="card-img-top" alt="Harry Potter e a Pedra Filosofal">
                     <div class="card-body">
                         <h5 class="card-title">Harry Potter e a Pedra Filosofal</h5>
-                        <p class="card-text">
-                            Harry descobre que é um bruxo e começa seus estudos
-                            em Hogwarts, uma escola de magia. Lá, conhece novos
-                            amigos e descobre mistérios sobre seu passado.
-                        </p>
-                        <a href="compra.html" class="btn btn-primary">Comprar</a>
+                        <p class="card-text">Harry descobre que é um bruxo e começa seus estudos em Hogwarts.</p>
+                        <p>R$ 49,90 <a href="compra.html" class="btn btn-primary">Comprar</a></p>
                     </div>
                 </div>
             </div>
 
-            
             <div class="col-md-4 mb-4">
                 <div class="card h-100">
                     <img src="img/alicepaismaravilhas.jpg" class="card-img-top" alt="Alice no País das Maravilhas">
                     <div class="card-body">
                         <h5 class="card-title">Alice no País das Maravilhas</h5>
-                        <p class="card-text">
-                            Alice entra em um mundo fantástico, onde encontra
-                            personagens curiosos e vive situações inesperadas.
-                            Uma história cheia de imaginação e fantasia.
-                        </p>
-                        <a href="compra.html" class="btn btn-primary">Comprar</a>
+                        <p class="card-text">Alice entra em um mundo fantástico cheio de personagens diferentes.</p>
+                        <p>R$ 29,90 <a href="compra.html" class="btn btn-primary">Comprar</a></p>
                     </div>
                 </div>
             </div>
 
-    
             <div class="col-md-4 mb-4">
                 <div class="card h-100">
                     <img src="img/ilhatesouro.jpg" class="card-img-top" alt="A Ilha do Tesouro">
                     <div class="card-body">
                         <h5 class="card-title">A Ilha do Tesouro</h5>
-                        <p class="card-text">
-                            Jim Hawkins encontra um mapa do tesouro e embarca
-                            em uma viagem cheia de aventuras, piratas e
-                            descobertas em uma ilha misteriosa.
-                        </p>
-                        <a href="compra.html" class="btn btn-primary">Comprar</a>
+                        <p class="card-text">Uma aventura em busca de um tesouro escondido em uma ilha.</p>
+                        <p>R$ 39,90 <a href="compra.html" class="btn btn-primary">Comprar</a></p>
                     </div>
                 </div>
             </div>
+
         </div>
     </div>
 
-    <footer class="bg-dark text-white text-center p-4 mt-4">
-        <h5>Storebooks</h5>
-        <p>Desenvolvido por: João Miguel Cavalcante dos Santos</p>
-        <p>Orientadora: Profª M.Sc. Debora Batista Paulo</p>
-        <p>Curso: Técnico em Informática - ETEC de Barueri</p>
-        <p class="mb-0">© 2026 Storebooks - Todos os direitos reservados.</p>
 
+    <footer class="bg-dark text-white text-center p-4">
+        <p>Storebooks</p>
+        <p>João Miguel Cavalcante dos Santos</p>
+        <p>Profª M.Sc. Debora Batista Paulo</p>
+        <p>Técnico em Informática - ETEC de Barueri</p>
+        <p>© 2026 Storebooks</p>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
 
 </body>
-
 </html>
